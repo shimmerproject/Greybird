@@ -30,7 +30,7 @@ The Gtk+3 theme uses the builtin engine and consequently has no dependencies.
 ### Build dependencies ###
 Debian or Ubuntu:
 
-`sudo apt install autoconf libgdk-pixbuf2.0-dev libglib2.0-bin librsvg2-dev meson ruby-sass sassc`
+`sudo apt install autoconf libgdk-pixbuf-2.0-dev libglib2.0-bin librsvg2-dev meson ruby-sass sassc`
 
 Fedora:
 
