@@ -278,25 +278,27 @@ entry {
       &.right { @include undershoot(right); }
     }
 
+    &:backdrop {
+      @include entry(backdrop);
+
+      transition: $backdrop_transition;
+    }
+
     &.flat {
       &:focus-within, &:backdrop, &:disabled, &:backdrop:disabled, & {
         min-height: 0;
         padding: 2px;
+        color: inherit;
         background-color: transparent;
         border-color: transparent;
         border-radius: 0;
+        transition: none;
       }
     }
 
     &:focus-within { @include entry(focus); }
 
     &:disabled { @include entry(insensitive); }
-
-    &:backdrop {
-      @include entry(backdrop);
-
-      transition: $backdrop_transition;
-    }
 
     &:backdrop:disabled { @include entry(backdrop-insensitive); }
 
